@@ -1,0 +1,85 @@
+/* THEME */
+:root {
+  --bg: #f5f7fb;
+  --card: #ffffff;
+  --text: #1f2937;
+  --muted: #6b7280;
+  --brand1: #5b7cff;
+  --brand2: #7b49ff;
+  --shadow: 0 10px 24px rgba(0,0,0,0.08);
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Inter, system-ui, Arial, sans-serif; color: var(--text); background: var(--bg); }
+.container { max-width: 920px; margin: 0 auto; padding: 0 16px; }
+
+/* HEADER */
+.site-header {
+  background: linear-gradient(90deg, var(--brand1), var(--brand2));
+  color: #fff;
+}
+.header-inner { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+.logo { margin: 0; font-size: 24px; font-weight: 800; }
+.nav a { color: #e8ecff; margin-left: 20px; text-decoration: none; font-weight: 600; }
+.nav a:hover { text-decoration: underline; }
+
+/* MAIN */
+.main { padding: 32px 0 56px; }
+
+/* CARD */
+.card {
+  background: var(--card);
+  border-radius: 14px;
+  padding: 24px;
+  box-shadow: var(--shadow);
+  margin-bottom: 28px;
+}
+.card-title { margin: 0 0 8px; font-size: 26px; }
+.card-content { margin: 0 0 12px; color: var(--muted); line-height: 1.6; }
+.meta { display: flex; gap: 24px; margin: 8px 0 16px; color: var(--text); }
+
+/* BUTTONS */
+.btn {
+  border: 0;
+  border-radius: 10px;
+  padding: 10px 16px;
+  background: #ffb400;
+  color: #111827;
+  font-weight: 700;
+  cursor: pointer;
+}
+.btn:hover { filter: brightness(0.95); }
+.like-btn { margin-bottom: 16px; background: #ffd166; }
+
+/* COMMENTS */
+.comments h3 { margin: 12px 0; }
+.comment-form { display: flex; gap: 10px; margin: 8px 0 14px; }
+.comment-form input {
+  flex: 1;
+  padding: 12px 14px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  outline: none;
+}
+.comment-form input:focus { border-color: var(--brand1); }
+.existing ul { margin: 6px 0 0; padding-left: 18px; }
+
+/* FOOTER */
+.site-footer { background: #0f172a; color: #cbd5e1; padding: 18px 0; text-align: center; }
+
+/* Sticky Footer Layout */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+}
+
+.app-wrapper {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-content {
+  flex: 1;
+}
+
